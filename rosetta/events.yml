@@ -545,7 +545,7 @@ games:
       callback:
         parameters: []
       deprecated: true
-    - name: OnDoTileBuilding2
+    - name: OnDoTileBuilding_Keyboard
       notes: Triggered every tick while the local mouse and keyboard player has a
         build cursor (or other drag).
       context:
@@ -570,7 +570,7 @@ games:
         - name: square
           type: IsoGridSquare | nil
           notes: The square the build cursor is over.
-    - name: OnDoTileBuilding3
+    - name: OnDoTileBuilding_Joypad
       notes: Triggered every tick while a controller player has a build cursor (or
         other drag).
       context:
